@@ -11,6 +11,15 @@ En ambos casos encontrarás varios archivos.
 
 [![Youtube](https://img.shields.io/static/v1?label=&message=aprender%20teoria&color=FF0000&logo=youtube&logoColor=white&style=for-the-badge)](https://www.youtube.com/watch?v=f0LpZoyY1gE)
 
+## 🌐 Aprende más en eduardofierro.pro
+
+- Lección en vídeo: [Metodologías CSS: BEM, SUIT CSS y CUBE CSS](https://eduardofierro.pro/cursos/curso-de-css/bem-suit-y-cube)
+- Lección en vídeo: [Cómo nombrar clases en CSS con BEM](https://eduardofierro.pro/cursos/curso-de-css/nombrar-clases-con-bem)
+- Lección en vídeo: [Cómo nombrar clases en CSS con SUIT CSS](https://eduardofierro.pro/cursos/curso-de-css/nombrar-clases-con-suitcss)
+- Lección en vídeo: [Nomenclaturas en CSS: camelCase, snake_case, PascalCase y kebab-case](https://eduardofierro.pro/cursos/curso-de-css/nomenclaturas-en-css)
+- Lección en vídeo: [Arquitectura CSS: OOCSS, ITCSS, ACSS, SMACSS y BEMIT](https://eduardofierro.pro/cursos/curso-de-css/arquitectura-css)
+- Curso gratis: [Curso de CSS](https://eduardofierro.pro/cursos/curso-de-css)
+
 ## 🔴 Vídeos relacionados con las metodologías
 
 | Nombre | Youtube |
