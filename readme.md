@@ -18,6 +18,7 @@ En ambos casos encontrarás varios archivos.
 - Lección en vídeo: [Cómo nombrar clases en CSS con SUIT CSS](https://eduardofierro.pro/cursos/curso-de-css/nombrar-clases-con-suitcss)
 - Lección en vídeo: [Nomenclaturas en CSS: camelCase, snake_case, PascalCase y kebab-case](https://eduardofierro.pro/cursos/curso-de-css/nomenclaturas-en-css)
 - Lección en vídeo: [Arquitectura CSS: OOCSS, ITCSS, ACSS, SMACSS y BEMIT](https://eduardofierro.pro/cursos/curso-de-css/arquitectura-css)
+- Artículo: [Cómo nombrar clases en CSS con BEM: guía con ejemplos](https://eduardofierro.pro/blog/bem-css-nombrar-clases)
 - Curso gratis: [Curso de CSS](https://eduardofierro.pro/cursos/curso-de-css)
 
 ## 🔴 Vídeos relacionados con las metodologías
